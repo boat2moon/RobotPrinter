@@ -31,3 +31,5 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: deploy
+          # 本仓库未把 wrangler 列为依赖；v3 不认 wrangler.jsonc，固定用 v4
+          wranglerVersion: "4"
